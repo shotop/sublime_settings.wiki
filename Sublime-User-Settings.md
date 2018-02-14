@@ -1,3 +1,4 @@
+```
 {
 	"auto_complete_commit_on_tab": true,
 	"caret_style": "solid",
@@ -61,3 +62,4 @@
 	"word_separators": "./\\()\"'-:,.;<>~@#$%^&*|+=[]{}`~",
 	"word_wrap": false
 }
+```
